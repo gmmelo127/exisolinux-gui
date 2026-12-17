@@ -22,4 +22,6 @@ Debian / Ubuntu / Mint: sudo apt install python3-tk
 openSUSE: sudo zypper install python3-tk
 
 ------------
-In terminal type: python patch360_gui.py
+Open folder "/extract-xis"" and right click on Proprietes. Go Permissions, mark "Execute as program" and save/OK
+
+Open terminal in "exisolinux-gui" folder and type: python patch360_gui.py
